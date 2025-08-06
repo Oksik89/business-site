@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Бізнес Консультації</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fdfdfd;
+            color: #111;
+        }
+        header, section, footer {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        header {
+            background-color: #eef;
+            text-align: center;
+        }
+        .team, .carousel, .contacts {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .member, .carousel-item {
+            flex: 1 1 calc(33% - 20px);
+            background: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input, textarea, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        .carousel {
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Консультації для розвитку бізнесу</h1>
+    <p>Фінанси • HR • Продажі • Закупки • Логістика • Систематизація процесів</p>
+</header>
+
+<section>
+    <h2>Про нас</h2>
+    <p>Ми — команда експертів, яка допомагає малому та середньому бізнесу зростати та масштабуватись. Наша мета — перетворити хаос у системність і прибутковість.</p>
+</section>
+
+<section>
+    <h2>Наші послуги</h2>
+    <ul>
+        <li>Фінансовий аудит та планування</li>
+        <li>Систематизація бізнес-процесів</li>
+        <li>Побудова команди (HR)</li>
+        <li>Оптимізація продажів</li>
+        <li>Управління закупками та логістикою</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Наша команда</h2>
+    <div class="team">
+        <div class="member">
+            <img src="photo1.jpg" alt="Фото 1">
+            <h3>Оксана Кунцевич</h3>
+            <p>Експерт з розвитку бізнесу</p>
+        </div>
+        <div class="member">
+            <img src="photo2.jpg" alt="Фото 2">
+            <h3>Ірина Мельник</h3>
+            <p>HR-консультант</p>
+        </div>
+        <div class="member">
+            <img src="photo3.jpg" alt="Фото 3">
+            <h3>Андрій Стеценко</h3>
+            <p>Фінансовий аналітик</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Наші кейси та відгуки</h2>
+    <div class="carousel">
+        <div class="carousel-item">
+            <p>“Після консультацій ми втричі збільшили продажі. Дякуємо!”</p>
+        </div>
+        <div class="carousel-item">
+            <p>“Команда Оксани допомогла вибудувати відділ закупівель за 2 тижні.”</p>
+        </div>
+        <div class="carousel-item">
+            <p>“Нарешті зрозуміли фінанси в компанії. Прості інструменти — крутий результат.”</p>
+        </div>
+    </div>
+</section>
+
+<section class="contacts">
+    <div style="flex: 2">
+        <h2>Зворотній зв'язок</h2>
+        <form action="mailto:uknara.ua@gmail.com" method="POST" enctype="text/plain">
+            <input type="text" name="name" placeholder="Ваше ім’я" required>
+            <input type="email" name="email" placeholder="Ваш Email" required>
+            <textarea name="message" rows="4" placeholder="Ваше повідомлення"></textarea>
+            <button type="submit">Надіслати</button>
+        </form>
+    </div>
+    <div style="flex: 1">
+        <h2>Швидкий контакт</h2>
+        <p><a href="https://t.me/The_oksik" target="_blank">Написати у Telegram</a></p>
+        <img src="qr-code.png" alt="QR для візитки">
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Бізнес Консультації • uknara.ua@gmail.com</p>
+</footer>
+
+</body>
+</html>
